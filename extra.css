@@ -1,0 +1,189 @@
+/* Contact section spacing and dark-mode fixes */
+#contact h2 {
+  margin-top: 30px;
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #111;
+}
+
+/* give the contact section a little extra top padding */
+.section#contact {
+  padding-top: 160px;
+}
+
+/* In dark mode, make the gray contact section dark and ensure form text contrasts */
+body.dark .gray {
+  background: #071022;
+}
+
+body.dark .gray h2 {
+  color: #ffffff;
+}
+
+body.dark .gray input,
+body.dark .gray textarea {
+  background: #071022;
+  color: #e6eef8;
+  border-color: #334155;
+}
+
+body.dark .gray button {
+  background: #0ea5ff;
+  color: #01203a;
+  border: none;
+}
+
+/* Ensure the contact section remains visible (don't hide it by .reveal) */
+#contact.reveal {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+  transition: none !important;
+}
+
+/* Prevent the anchor from being hidden behind the fixed navbar */
+#contact {
+  scroll-margin-top: 120px;
+}
+
+/* Dark mode text and placeholder improvements for better contrast */
+body.dark .gray {
+  background: #071022;
+  color: #e6eef8;
+}
+
+body.dark #contact h2 {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+body.dark .gray input,
+body.dark .gray textarea {
+  background: #071022;
+  color: #e6eef8;
+  border: 1px solid #334155;
+}
+
+body.dark .gray input::placeholder,
+body.dark .gray textarea::placeholder {
+  color: #94a3b8;
+}
+
+/* Grayscale mode: apply black & white filter instead of full dark theme */
+body.grayscale {
+  filter: grayscale(100%) contrast(95%);
+}
+
+/* Split dark — top becomes dark, bottom stays light */
+body.split-dark header.navbar,
+body.split-dark .hero,
+body.split-dark #about {
+  background: #071022 !important;
+  color: #e6eef8 !important;
+}
+
+body.split-dark header.navbar a { color: #e6eef8 !important; }
+
+body.split-dark .hero .hero-name,
+body.split-dark .hero .greeting,
+body.split-dark .hero .btn-primary {
+  color: #e6eef8 !important;
+}
+
+/* Ensure the 'I'm a Web Developer' role is visible in the dark top area */
+body.split-dark .main-role {
+  color: #e6eef8 !important;
+}
+
+/* Make the 'GET IN TOUCH WITH ME' outline button visible */
+body.split-dark .btn-outline-clear {
+  color: #10b981 !important;
+  border-color: #10b981 !important;
+  background: transparent !important;
+}
+body.split-dark .btn-outline-clear:hover {
+  background: #10b981 !important;
+  color: #fff !important;
+}
+
+/* Add a light background behind the profile image so it stands out on dark top */
+body.split-dark .profile-image-wrapper {
+  background: #ffffff !important;
+  padding: 10px !important;
+  border-radius: 16px !important;
+}
+
+body.split-dark #contact,
+body.split-dark .gray {
+  background: #ffffff !important;
+  color: #111 !important;
+}
+
+body.split-dark #contact h2 { color: #111 !important; }
+
+body.split-dark #contact input,
+body.split-dark #contact textarea {
+  background: #ffffff;
+  color: #111;
+  border: 1px solid #ccc;
+}
+
+body.split-dark #contact input::placeholder,
+body.split-dark #contact textarea::placeholder {
+  color: #777;
+}
+
+body.split-dark #contact button {
+  background: #1e293b;
+  color: #fff;
+  border: none;
+}
+
+/* Ensure the footer becomes dark in split-dark mode and text/icons contrast */
+body.split-dark .footer-dark {
+  background: #071022 !important;
+  color: #e6eef8 !important;
+}
+
+body.split-dark .footer-dark .footer-top,
+body.split-dark .footer-dark .footer-bottom,
+body.split-dark .footer-dark .footer-info,
+body.split-dark .footer-dark .footer-brand,
+body.split-dark .footer-dark .footer-name {
+  color: inherit !important;
+}
+
+body.split-dark .footer-dark hr { border-top-color: #334155 !important; }
+
+body.split-dark .footer-dark .footer-name { color: #e6eef8 !important; }
+body.split-dark .footer-dark .footer-name span { color: #e6eef8 !important; }
+
+body.split-dark .footer-dark .social-link { color: #e6eef8 !important; }
+
+/* Add subtle top shadow for separation when footer is dark */
+body.split-dark .footer-dark {
+  box-shadow: 0 -6px 20px rgba(0,0,0,0.25) !important;
+}
+
+/* Footer role style */
+.footer-role {
+  margin-top: 6px;
+  color: #94a3b8;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+/* CTA color override (primary outline button) */
+.btn-outline-clear {
+  color: #10b981 !important;
+  border-color: #10b981 !important;
+  background: transparent !important;
+  transition: background .18s, color .18s, border-color .18s;
+}
+
+.btn-outline-clear:hover {
+  background: #10b981 !important;
+  color: #fff !important;
+  border-color: #10b981 !important;
+}
+
+
